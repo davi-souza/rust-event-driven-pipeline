@@ -1,0 +1,23 @@
+services:
+  main:
+    build:
+      context: .
+    container_name: sqs-poc-main
+    environment:
+      DASHBOARD_BIND_ADDRESS: 0.0.0.0:8080
+      PROCESSOR_ENDPOINT: http://main:8080/process
+      REDIS_URL: redis://redis:6379
+      RUNTIME: redis
+    ports:
+      - "8080:8080"
+    volumes:
+      - .:/workspace
+    working_dir: /workspace
+    depends_on:
+      - redis
+
+  redis:
+    image: redis:7-alpine
+    container_name: sqs-poc-redis
+    ports:
+      - "6379:6379"

@@ -1,0 +1,8 @@
+target/
+var/
+node_modules/
+dist/
+apps/dashboard_server/frontend/node_modules/
+apps/dashboard_server/frontend/dist/
+AGENTS.md
+.agents/**

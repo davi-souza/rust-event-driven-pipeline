@@ -1,0 +1,13 @@
+{
+  "name": "sqs-poc-dashboard",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/build-renderer.mjs",
+    "test:ssr": "node src/ssr-smoke-test.mjs"
+  },
+  "dependencies": {
+    "svelte": "^5.0.0"
+  },
+  "devDependencies": {}
+}
